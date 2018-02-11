@@ -1,5 +1,5 @@
 # Main page of settings
-When you click on settings you go on this page, there are several sections
+When you click on settings you go on this page, there are several sections, all these sections are available except the "advanced settings one" which will be unlocked if you have gathered at least 101 points. And when you do have 101 points there is a window that appears to tell you that you have unlocked advanced settings, and an explanation of what you can do with these advanced settings
 ## Highlight secondary selection
 Enable or not the highlighting of the adjacent cells of the cell you've touched (and the cells in the same zone, and the potential sister cells)
 * [ ] Highlight secondary selection
