@@ -18,6 +18,10 @@ The 6 blocks will represent the 6 different systems of variables that you can ha
 One of the blocks contains the digits 1 2 3 4 5 and this cannot be modified, but the block can still be moved. The other blocks have default values in the squares that will be specified below, but can be totally modified by the user. It is possible to put digits in these editable squares, for example you could have the system 1 x y z 5.  
 You can also put twice the same value either in several systems or even in one system (even though for this last option it's useless). In each square you can put any letter of the latin alphabet, either lower or upper case, and those of the greek alphabet, but perhaps not the upper case letters that are also in the latin alphabet (for example an upper case alpha is like an upper case a, so to avoid possible confusions, we should forbid it.)  
 When you click on an editable square, a "keyboard" appears, with these 2 alphabets lower and upper case (see image)  
+![The 6 blocks of the settings](pics/Blocks_of_advanced_settings.jpg)
+ 
 The letter that appears in the game screen to represent the system of variables is either 1 for the full digits system or the first non digit letter starting from the left (see image)
+
+![Explanation of how a system is shown by a letter](pics/Representant.jpg)
 
 Images incoming
