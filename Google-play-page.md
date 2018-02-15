@@ -6,10 +6,10 @@ This is the page with all the info about our application, as it will appear in t
 Pentatonic
 
 ## Short description (< 80), required
-TODO
+Pentatonic is a logic-based puzzle, with intellectually stimulating reasoning.
 
 ## Full description (< 4000), required
-TODO
+Pentatonic is a logic-based puzzle, it is a grid of squared cells, divided into zones of different shapes. The aim is to fill cells with digits from 1 to 5 while respecting two conditions : In a zone of 5 cells you
 
 ## Graphic assets
 
